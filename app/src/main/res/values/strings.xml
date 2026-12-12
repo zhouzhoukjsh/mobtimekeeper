@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">自律使用手机</string>
+    <string name="wallpaper_desc">桌面显示剩余专注时间与今日用机时长；同时让守护进程更不容易被系统清掉。</string>
+
+    <string name="widget_overview">今日概览</string>
+    <string name="widget_focus">专注倒计时</string>
+    <string name="widget_usage">用机时长</string>
+</resources>

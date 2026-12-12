@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="green">#16A05A</color>
+    <color name="green_d">#0C7F43</color>
+    <color name="green_l">#EFFAF3</color>
+    <color name="blue">#2468E8</color>
+    <color name="blue_l">#F2F6FF</color>
+    <color name="orange">#F59A18</color>
+    <color name="orange_l">#FFF7EA</color>
+    <color name="purple">#7C5CE8</color>
+    <color name="red">#EF4B43</color>
+    <color name="red_l">#FFF2F1</color>
+    <color name="ink">#14213D</color>
+    <color name="muted">#687184</color>
+    <color name="line">#E6EAF1</color>
+    <color name="page">#F5F7FB</color>
+    <color name="card">#FFFFFF</color>
+    <color name="lock_bg">#0B1F16</color>
+    <color name="white_10">#1AFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+</resources>

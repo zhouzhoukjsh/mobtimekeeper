@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lockRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_lock"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingStart="26dp"
+    android:paddingTop="56dp"
+    android:paddingEnd="26dp"
+    android:paddingBottom="74dp">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.6" />
+
+    <TextView
+        android:id="@+id/lockName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="番茄专注"
+        android:textColor="#DCF5E7"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/lockReason"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:text="专注中，把注意力收回来"
+        android:textColor="#8FCFAB"
+        android:textSize="14sp" />
+
+    <com.zhousys.mobtimekeeper.widget.RingView
+        android:id="@+id/lockRing"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="34dp" />
+
+    <TextView
+        android:id="@+id/lockMotto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:text=""
+        android:textColor="#B9C6D6"
+        android:textSize="13.5sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/btnSkip"
+        android:layout_width="wrap_content"
+        android:layout_height="44dp"
+        android:background="@drawable/bg_lock_btn"
+        android:gravity="center"
+        android:minWidth="190dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:text="使用 10 积分跳过"
+        android:textColor="#E8F3ED"
+        android:textSize="13.5sp" />
+
+    <TextView
+        android:id="@+id/btnEndCountup"
+        android:layout_width="wrap_content"
+        android:layout_height="42dp"
+        android:background="@drawable/bg_lock_btn"
+        android:gravity="center"
+        android:minWidth="190dp"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:text="结束正计时并记录"
+        android:textColor="#9FC4B0"
+        android:textSize="13sp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnRest"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_lock_rest"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="休息"
+            android:textColor="#D8F5E6"
+            android:textSize="12.5sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/btnWhitelist"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:background="@drawable/bg_lock_btn"
+            android:gravity="center"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:text="白名单"
+            android:textColor="#BFD9CB"
+            android:textSize="12.5sp" />
+
+        <TextView
+            android:id="@+id/lockFooter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:lineSpacingExtra="2dp"
+            android:text=""
+            android:textColor="#7A5E4A"
+            android:textSize="11sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/btnPanic"
+            android:layout_width="wrap_content"
+            android:layout_height="32dp"
+            android:layout_marginStart="10dp"
+            android:gravity="center"
+            android:paddingStart="8dp"
+            android:paddingEnd="4dp"
+            android:text="应急退出"
+            android:textColor="#5E7285"
+            android:textSize="11.5sp" />
+    </LinearLayout>
+</LinearLayout>
