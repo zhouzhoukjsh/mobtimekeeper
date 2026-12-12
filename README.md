@@ -5,7 +5,6 @@
   <p>
     <img alt="platform" src="https://img.shields.io/badge/Android-6.0%2B-16A05A?style=flat-square">
     <img alt="kotlin" src="https://img.shields.io/badge/Kotlin-1.9-16A05A?style=flat-square">
-    <img alt="offline" src="https://img.shields.io/badge/offline-local%20only-93A0B3?style=flat-square">
   </p>
 </div>
 
